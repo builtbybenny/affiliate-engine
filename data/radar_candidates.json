@@ -1,13 +1,5 @@
 {
   "items": {
-    "newwhatsappheadwantstomaketheappeasiertousegiveitsaimorechops": {
-      "title": "New WhatsApp head wants to make the app easier to use, give its AI more chops",
-      "link": "https://techcrunch.com/2026/11/10/new-whatsapp-head-wants-to-make-the-app-easier-to-use-give-its-ai-more-chops/",
-      "desc": "Kunal Shah said the company wants to make voice notes, groups, stickers, and video \"simpler and more expressive.\"",
-      "score": 7,
-      "source": "techcrunch",
-      "seen": "2026-11-15T10:01:09+00:00"
-    },
     "metalaunchesdirectastandalonemessagingappforinstagram": {
       "title": "Meta launches Direct, a stand-alone messaging app for Instagram",
       "link": "https://techcrunch.com/2026/11/17/meta-launches-direct-a-standalone-messaging-app-for-instagram/",
@@ -32,22 +24,6 @@
       "source": "techcrunch",
       "seen": "2026-11-22T10:26:17+00:00"
     },
-    "musecannowplacecallstousbusinessesifyoupay": {
-      "title": "Muse can now place calls to US businesses \u2014 if you pay",
-      "link": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
-      "desc": "Muse's AI can now place outbound calls to U.S. businesses \u2014 but it's not free.",
-      "score": 6,
-      "source": "techcrunch",
-      "seen": "2026-11-15T10:01:09+00:00"
-    },
-    "mediumsnewtkappbringsaiassistancedirectlyintothewritingprocess": {
-      "title": "Medium\u2019s new TK app brings AI assistance directly into the writing process",
-      "link": "https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/",
-      "desc": "Medium's new writing app embraces AI-assisted writing, despite growing controversy over the technology's role in publishing.",
-      "score": 6,
-      "source": "techcrunch",
-      "seen": "2026-11-15T10:01:09+00:00"
-    },
     "spotifysnewtoolaimstostopdeepfakesfrombeingattributedtorealartists": {
       "title": "Spotify\u2019s new tool aims to stop deepfakes from being attributed to real artists",
       "link": "https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/",
@@ -55,54 +31,6 @@
       "score": 6,
       "source": "techcrunch",
       "seen": "2026-11-22T10:26:17+00:00"
-    },
-    "elevenlabsnewappcombinesmeetingnotetakinganddictationforteams": {
-      "title": "ElevenLabs\u2019 new app combines meeting note-taking and dictation for teams",
-      "link": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/",
-      "desc": "ElevenAI is a new meeting notetaker and dictation app aimed at teams and enterprises.",
-      "score": 5,
-      "source": "techcrunch",
-      "seen": "2026-11-15T10:01:09+00:00"
-    },
-    "photalabsusesaitoturneverydayphotosintoprofessionallookingshots": {
-      "title": "Phota Labs uses AI to turn everyday photos into professional-looking shots",
-      "link": "https://techcrunch.com/2026/11/12/phota-labs-uses-ai-to-turn-everyday-photos-into-professional-looking-shots/",
-      "desc": "Rather than giving consumers yet another photo-editing tool, Phota Labs aims to use advances in AI to automate the editing process so it\u2019s easier for anyone to turn everyday moments into better photos.",
-      "score": 5,
-      "source": "techcrunch",
-      "seen": "2026-11-15T10:01:09+00:00"
-    },
-    "sundropturnsyourendlessbabyphotosintorecapstimelapsesandmorewithoutai": {
-      "title": "Sundrop turns your endless baby photos into recaps, time lapses, and more \u2014 without AI",
-      "link": "https://techcrunch.com/2026/11/10/sundrop-turns-your-endless-baby-photos-into-recaps-time-lapses-and-more-without-ai/",
-      "desc": "Sundrop is a new iPhone app that uses Apple's on-device AI to help parents rediscover their favorite photos and create keepsakes without uploading images to the cloud.",
-      "score": 5,
-      "source": "techcrunch",
-      "seen": "2026-11-15T10:01:09+00:00"
-    },
-    "metasaiagentmuselandsonapplewatchandandroidwearos": {
-      "title": "Meta\u2019s AI agent Muse lands on Apple Watch and Android Wear OS",
-      "link": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/",
-      "desc": "Users can now interact with Meta\u2019s AI assistant through voice calls, text messages, or dictation on their Apple Watch.",
-      "score": 5,
-      "source": "techcrunch",
-      "seen": "2026-11-15T10:01:09+00:00"
-    },
-    "automatticdebutsaplatformtodeployvibecodingappsamidachanginginternet": {
-      "title": "Automattic debuts a platform to deploy vibe-coding apps amid a changing internet",
-      "link": "https://techcrunch.com/2026/11/09/automattic-debuts-a-platform-to-deploy-vibe-coding-apps-amid-a-changing-internet/",
-      "desc": "Automattic aims to compete with the likes of Lovable with Spacefast.",
-      "score": 5,
-      "source": "techcrunch",
-      "seen": "2026-11-15T10:01:09+00:00"
-    },
-    "lovableappsexposepassportdetailsandmorethan200kprivatemessages": {
-      "title": "Lovable apps expose passport details and more than 200K private messages",
-      "link": "https://www.crissyfield.de/research/lovable-en/",
-      "desc": "Article URL: https://www.crissyfield.de/research/lovable-en/\nComments URL: https://news.ycombinator.com/item?id=50499017\nPoints: 810\n# Comments: 314",
-      "score": 5,
-      "source": "hn-front",
-      "seen": "2026-11-15T10:01:14+00:00"
     },
     "signalrestrictsmobilescreenshotsasitconfrontsexistentialthreatofaisurveillance": {
       "title": "Signal restricts mobile screenshots as it confronts \u2018existential threat\u2019 of AI surveillance",
@@ -136,29 +64,21 @@
       "source": "hn-front",
       "seen": "2026-11-22T10:26:19+00:00"
     },
-    "gotemail": {
-      "title": "GotEmail",
-      "link": "https://www.producthunt.com/products/gotemail",
-      "desc": "",
-      "score": 4,
-      "source": "producthunt",
-      "seen": "2026-11-15T10:01:09+00:00"
-    },
-    "microsoftslatestemailoutageturnedintoafullblownglobalcloudcrisis": {
-      "title": "Microsoft\u2019s latest email outage turned into a full-blown global cloud crisis",
-      "link": "https://techcrunch.com/2026/11/13/microsoft-latest-email-outage-turned-into-a-full-blown-global-cloud-crisis/",
-      "desc": "Microsoft's daylong outage began with Outlook and Teams and ended up taking much of the company's cloud services offline. Microsoft says it's gradually restoring service.",
-      "score": 4,
+    "metabringsitsmuseaiassistantdirectlyintoinstagramdms": {
+      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
+      "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+      "desc": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
+      "score": 5,
       "source": "techcrunch",
-      "seen": "2026-11-15T10:01:09+00:00"
+      "seen": "2026-11-29T11:07:51+00:00"
     },
-    "anthropiclaunchesclaudemeetingstoturnworkplacediscussionsintoplansandtasks": {
-      "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
-      "link": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
-      "desc": "As participants talk, Claude can draft the plan being discussed, map out a timeline on a whiteboard, answer questions in the meeting chat, and access connected work apps to retrieve information, such as last year's figures.",
-      "score": 4,
+    "googlesearchsaimodecannowtapintodriveandwalletformorepersonalizedresponses": {
+      "title": "Google Search\u2019s AI Mode can now tap into Drive and Wallet for more personalized responses",
+      "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
+      "desc": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
+      "score": 5,
       "source": "techcrunch",
-      "seen": "2026-11-15T10:01:09+00:00"
+      "seen": "2026-11-29T11:07:51+00:00"
     },
     "googlegivesgeminitheabilitytouseyourmacforyou": {
       "title": "Google gives Gemini the ability to use your Mac for you",
@@ -167,7 +87,23 @@
       "score": 4,
       "source": "techcrunch",
       "seen": "2026-11-22T10:26:17+00:00"
+    },
+    "pinterestwillnowletparentslimittheaigeneratedcontenttheirteenssee": {
+      "title": "Pinterest will now let parents limit the AI-generated content their teens see",
+      "link": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
+      "desc": "While other social platforms have focused on restricting teens' access to AI chatbots, Pinterest is addressing the AI content filling their feeds.",
+      "score": 4,
+      "source": "techcrunch",
+      "seen": "2026-11-29T11:07:51+00:00"
+    },
+    "gmailsendasendsjanuary2027": {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "desc": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\nComments URL: https://news.ycombinator.com/item?id=50681509\nPoints: 446\n# Comments: 243",
+      "score": 4,
+      "source": "hn-front",
+      "seen": "2026-11-29T11:07:51+00:00"
     }
   },
-  "last_run": "2026-11-22T10:26:19+00:00"
+  "last_run": "2026-11-29T11:07:51+00:00"
 }
