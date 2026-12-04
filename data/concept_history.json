@@ -58,11 +58,12 @@
     "price_transparency::beehiiv",
     "hidden_feature::beehiiv",
     "price_transparency::systeme",
-    "workflow_gap::systeme"
+    "workflow_gap::systeme",
+    "cost_of_waiting::beehiiv"
   ],
   "product_last": {
     "systeme": "2026-12-04",
-    "beehiiv": "2026-12-03",
+    "beehiiv": "2026-12-05",
     "notion": "2026-10-02",
     "canva": "2026-10-03",
     "pictory": "2026-10-09",
@@ -79,7 +80,7 @@
     "before_after::systeme": "2026-11-30",
     "mistake_angle::beehiiv": "2026-11-25",
     "workflow_gap::systeme": "2026-12-04",
-    "cost_of_waiting::beehiiv": "2026-11-21",
+    "cost_of_waiting::beehiiv": "2026-12-05",
     "hidden_feature::systeme": "2026-12-02",
     "objection_crusher::beehiiv": "2026-11-14",
     "price_transparency::systeme": "2026-12-03",
