@@ -1,5 +1,21 @@
 {
   "items": {
+    "metaaddspaidplantoeditswithmorestorageandhigherailimits": {
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "desc": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+      "score": 9,
+      "source": "techcrunch",
+      "seen": "2026-12-13T16:45:43+00:00"
+    },
+    "chatgptisonceagainapplesmostdownloadedfreeiphoneappintheus": {
+      "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "desc": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "score": 8,
+      "source": "techcrunch",
+      "seen": "2026-12-13T16:45:43+00:00"
+    },
     "googlesnewestappisacollaborativegamebuilderpillowfort": {
       "title": "Google\u2019s newest app is a collaborative game builder, Pillowfort",
       "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
@@ -7,6 +23,22 @@
       "score": 7,
       "source": "techcrunch",
       "seen": "2026-12-06T11:02:07+00:00"
+    },
+    "sunflowersaiemailappisdesignedtomakeyourinboxacalmerplace": {
+      "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "desc": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "score": 7,
+      "source": "techcrunch",
+      "seen": "2026-12-13T16:45:43+00:00"
+    },
+    "asgooglelaunchesitsaiagentminismetasmusecomestomessenger": {
+      "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "desc": "The expansion will put Muse in front of more people in a format that already feels familiar to them \u2014 a messaging app \u2014 rather than requiring them to download a separate application just to run the AI assistant.",
+      "score": 7,
+      "source": "techcrunch",
+      "seen": "2026-12-13T16:45:43+00:00"
     },
     "applesiphoneappoftheyearisaplayfulcameraappthatshunsai": {
       "title": "Apple\u2019s iPhone App of the Year is a playful camera app that shuns AI",
@@ -24,21 +56,45 @@
       "source": "techcrunch",
       "seen": "2026-12-06T11:02:07+00:00"
     },
-    "metabringsitsmuseaiassistantdirectlyintoinstagramdms": {
-      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "desc": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
-      "score": 5,
-      "source": "techcrunch",
-      "seen": "2026-11-29T11:07:51+00:00"
+    "freeaimastering": {
+      "title": "Free AI Mastering",
+      "link": "https://www.producthunt.com/products/free-ai-mastering",
+      "desc": "",
+      "score": 6,
+      "source": "producthunt",
+      "seen": "2026-12-13T16:45:43+00:00"
     },
-    "googlesearchsaimodecannowtapintodriveandwalletformorepersonalizedresponses": {
-      "title": "Google Search\u2019s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "desc": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
-      "score": 5,
+    "musenowintegrateswithadobehubspotandmorebusinessplatforms": {
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "desc": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "score": 6,
       "source": "techcrunch",
-      "seen": "2026-11-29T11:07:51+00:00"
+      "seen": "2026-12-13T16:45:43+00:00"
+    },
+    "quiverdebutsanewsreaderthatusesaitoorganizearticlesbytopic": {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "desc": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "score": 6,
+      "source": "techcrunch",
+      "seen": "2026-12-13T16:45:43+00:00"
+    },
+    "grubhubcofoundersainativefoodorderingstartupbitesraises6m": {
+      "title": "Grubhub co-founder\u2019s AI-native food-ordering startup Bites raises $6M",
+      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "desc": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "score": 6,
+      "source": "techcrunch",
+      "seen": "2026-12-13T16:45:43+00:00"
+    },
+    "thenewyorktimesisacquiringletterboxdfor330m": {
+      "title": "The New York Times is acquiring Letterboxd for $330M",
+      "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+      "desc": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+      "score": 6,
+      "source": "techcrunch",
+      "seen": "2026-12-13T16:45:43+00:00"
     },
     "hannesfreemusictools": {
       "title": "Hannes Free Music Tools",
@@ -72,21 +128,45 @@
       "source": "hn-front",
       "seen": "2026-12-06T11:02:11+00:00"
     },
-    "pinterestwillnowletparentslimittheaigeneratedcontenttheirteenssee": {
-      "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-      "link": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-      "desc": "While other social platforms have focused on restricting teens' access to AI chatbots, Pinterest is addressing the AI content filling their feeds.",
-      "score": 4,
+    "rocketmoneypromisedsubscriptionsavingsnowitspaying275mtosettleftcclaims": {
+      "title": "Rocket Money promised subscription savings \u2014 now it\u2019s paying $27.5M to settle FTC claims",
+      "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "desc": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+      "score": 5,
       "source": "techcrunch",
-      "seen": "2026-11-29T11:07:51+00:00"
+      "seen": "2026-12-13T16:45:43+00:00"
     },
-    "gmailsendasendsjanuary2027": {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "desc": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\nComments URL: https://news.ycombinator.com/item?id=50681509\nPoints: 446\n# Comments: 243",
-      "score": 4,
+    "geminiinchromecannowautomaticallyapplysavedaiskills": {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "score": 5,
+      "source": "techcrunch",
+      "seen": "2026-12-13T16:45:43+00:00"
+    },
+    "norilaunchesanaiagenttohelpfamiliesmanagetheireverydaylives": {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "desc": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "score": 5,
+      "source": "techcrunch",
+      "seen": "2026-12-13T16:45:43+00:00"
+    },
+    "robloxbringsitsaigamecreationtoolbuildtotheus": {
+      "title": "Roblox brings its AI game-creation tool Build to the US",
+      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "desc": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
+      "score": 5,
+      "source": "techcrunch",
+      "seen": "2026-12-13T16:45:43+00:00"
+    },
+    "alistof300androidphonesrunningios167toios27": {
+      "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
+      "link": "https://hackios.appaiproxy.com/",
+      "desc": "Article URL: https://hackios.appaiproxy.com/\nComments URL: https://news.ycombinator.com/item?id=50876712\nPoints: 22\n# Comments: 6",
+      "score": 5,
       "source": "hn-front",
-      "seen": "2026-11-29T11:07:51+00:00"
+      "seen": "2026-12-13T16:45:43+00:00"
     },
     "someonemadeawebsitetohelpyoufindyourspotifywrappedaudiotwin": {
       "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
@@ -97,5 +177,5 @@
       "seen": "2026-12-06T11:02:07+00:00"
     }
   },
-  "last_run": "2026-12-06T11:02:11+00:00"
+  "last_run": "2026-12-13T16:45:43+00:00"
 }
