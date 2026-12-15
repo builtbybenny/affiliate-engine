@@ -69,11 +69,12 @@
     "myth_crusher::systeme",
     "mistake_angle::systeme",
     "workflow_gap::beehiiv",
-    "workflow_gap::systeme"
+    "workflow_gap::systeme",
+    "quick_win::beehiiv"
   ],
   "product_last": {
     "systeme": "2026-12-14",
-    "beehiiv": "2026-12-13",
+    "beehiiv": "2026-12-15",
     "notion": "2026-10-02",
     "canva": "2026-10-03",
     "pictory": "2026-10-09",
@@ -81,7 +82,7 @@
     "gohighlevel": "2026-10-27"
   },
   "concept_last": {
-    "quick_win::beehiiv": "2026-10-29",
+    "quick_win::beehiiv": "2026-12-15",
     "cost_of_waiting::systeme": "2026-11-18",
     "day_in_life::beehiiv": "2026-11-23",
     "objection_crusher::systeme": "2026-11-24",
