@@ -8,6 +8,22 @@
       "source": "techcrunch",
       "seen": "2026-12-13T16:45:43+00:00"
     },
+    "readwisebookslaunchesitsallinonealternativetokindleandgoodreads": {
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "desc": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "score": 9,
+      "source": "techcrunch",
+      "seen": "2026-12-20T08:48:44+00:00"
+    },
+    "freebuffraises15masitbetsadscanpayforfreeaitools": {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "desc": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "score": 9,
+      "source": "techcrunch",
+      "seen": "2026-12-20T08:48:44+00:00"
+    },
     "chatgptisonceagainapplesmostdownloadedfreeiphoneappintheus": {
       "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
       "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
@@ -39,6 +55,30 @@
       "score": 7,
       "source": "techcrunch",
       "seen": "2026-12-13T16:45:43+00:00"
+    },
+    "metabringsmusetoindiaafterforcinginstinctoffwhatsapp": {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "desc": "The Muse app will be available only on iOS in India at launch.",
+      "score": 7,
+      "source": "techcrunch",
+      "seen": "2026-12-20T08:48:44+00:00"
+    },
+    "ukscmaorderswhatsapptoallowotheraiagentsafteritblockedinstinct": {
+      "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "desc": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "score": 7,
+      "source": "techcrunch",
+      "seen": "2026-12-20T08:48:44+00:00"
+    },
+    "applesayssirirecapandliverewindwontshipwithitslatestsoftwareupdate": {
+      "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "desc": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "score": 7,
+      "source": "techcrunch",
+      "seen": "2026-12-20T08:48:44+00:00"
     },
     "applesiphoneappoftheyearisaplayfulcameraappthatshunsai": {
       "title": "Apple\u2019s iPhone App of the Year is a playful camera app that shuns AI",
@@ -168,6 +208,22 @@
       "source": "hn-front",
       "seen": "2026-12-13T16:45:43+00:00"
     },
+    "lovablenowletsyouvibecodenativeiosandandroidapps": {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "desc": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "score": 5,
+      "source": "techcrunch",
+      "seen": "2026-12-20T08:48:44+00:00"
+    },
+    "poolintroducessigninwithphotostogiveappssmarteraccesstoyourcameraroll": {
+      "title": "Pool introduces \u2018Sign in with Photos\u2019 to give apps smarter access to your camera roll",
+      "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "desc": "The startup\u2019s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "score": 5,
+      "source": "techcrunch",
+      "seen": "2026-12-20T08:48:44+00:00"
+    },
     "someonemadeawebsitetohelpyoufindyourspotifywrappedaudiotwin": {
       "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
       "link": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
@@ -175,7 +231,31 @@
       "score": 4,
       "source": "techcrunch",
       "seen": "2026-12-06T11:02:07+00:00"
+    },
+    "claudewillnowletyoutriggertasksandwriteemailsbyvoice": {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "desc": "Claude can also now live translate a conversation with another person.",
+      "score": 4,
+      "source": "techcrunch",
+      "seen": "2026-12-20T08:48:44+00:00"
+    },
+    "sunosnewspinfeatureletsusersremixaimusicwithoutwritingprompts": {
+      "title": "Suno\u2019s new Spin feature lets users remix AI music without writing prompts",
+      "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "desc": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "score": 4,
+      "source": "techcrunch",
+      "seen": "2026-12-20T08:48:44+00:00"
+    },
+    "tiktokfined2bbyeuoverharmfulimpactofitsaddictivedesign": {
+      "title": "TikTok fined $2B by EU over harmful impact of its \u2018addictive design\u2019",
+      "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "desc": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
+      "score": 4,
+      "source": "techcrunch",
+      "seen": "2026-12-20T08:48:44+00:00"
     }
   },
-  "last_run": "2026-12-13T16:45:43+00:00"
+  "last_run": "2026-12-20T08:48:44+00:00"
 }
