@@ -86,11 +86,12 @@
     "quick_win::beehiiv",
     "before_after::systeme",
     "objection_crusher::beehiiv",
-    "day_in_life::systeme"
+    "day_in_life::systeme",
+    "price_transparency::beehiiv"
   ],
   "product_last": {
     "systeme": "2026-12-26",
-    "beehiiv": "2026-12-25",
+    "beehiiv": "2026-12-26",
     "notion": "2026-10-02",
     "canva": "2026-10-03",
     "pictory": "2026-10-09",
@@ -118,7 +119,7 @@
     "workflow_gap::beehiiv": "2026-12-13",
     "stack_drop::systeme": "2026-11-14",
     "myth_crusher::systeme": "2026-12-17",
-    "price_transparency::beehiiv": "2026-12-02",
+    "price_transparency::beehiiv": "2026-12-26",
     "stack_drop::beehiiv": "2026-12-18",
     "honest_versus::beehiiv": "2026-12-20"
   }
