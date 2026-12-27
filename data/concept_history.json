@@ -88,10 +88,11 @@
     "objection_crusher::beehiiv",
     "day_in_life::systeme",
     "price_transparency::beehiiv",
-    "before_after::beehiiv"
+    "before_after::beehiiv",
+    "cost_of_waiting::systeme"
   ],
   "product_last": {
-    "systeme": "2026-12-26",
+    "systeme": "2026-12-28",
     "beehiiv": "2026-12-27",
     "notion": "2026-10-02",
     "canva": "2026-10-03",
@@ -101,7 +102,7 @@
   },
   "concept_last": {
     "quick_win::beehiiv": "2026-12-23",
-    "cost_of_waiting::systeme": "2026-11-18",
+    "cost_of_waiting::systeme": "2026-12-28",
     "day_in_life::beehiiv": "2026-12-21",
     "objection_crusher::systeme": "2026-11-24",
     "before_after::beehiiv": "2026-12-27",
